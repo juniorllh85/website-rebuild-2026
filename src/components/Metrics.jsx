@@ -52,7 +52,7 @@ export default function Metrics({ onFormModalOpen, onDonateClick }) {
 
           {/* 2 - Safe Nutrition */}
           <div className="group relative rounded-3xl overflow-hidden cursor-pointer" style={{ minHeight: '24rem' }} onClick={handleCardClick}>
-            <img src="/images/food.webp" alt={t('Safe Nutrition', 'Nutrición segura')} className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110" />
+            <img src="/images/entregas/manos-platanos-verdes.webp" alt={t('Safe Nutrition', 'Nutrición segura')} className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110" />
             <div className="absolute inset-0 transition-all duration-500" style={{ background: 'linear-gradient(to top, rgba(5,10,20,0.96) 0%, rgba(5,10,20,0.45) 50%, rgba(5,10,20,0.2) 100%)' }} />
             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style={{ background: 'linear-gradient(to top, rgba(245,158,11,0.25) 0%, rgba(5,10,20,0.5) 100%)' }} />
             <div className="absolute inset-0 p-7 flex flex-col justify-end">

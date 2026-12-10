@@ -2,11 +2,20 @@ import React from 'react';
 import { PageHero, CtaBand } from '../components/PageParts';
 import { Link, useSeo, useT, useLang } from '../router';
 
+const foodGallery = [
+  { src: '/images/entregas/camion-platanos-aguacates.webp', en: 'Truck loaded with plantains and avocados ready for distribution', es: 'Camión cargado de plátanos y aguacates listo para la distribución' },
+  { src: '/images/entregas/voluntario-seleccionando-frutas.webp', en: 'A volunteer sorting fresh fruit for seniors', es: 'Un voluntario seleccionando fruta fresca para los adultos mayores' },
+  { src: '/images/entregas/manos-platanos-verdes.webp', en: 'A senior receiving a box of plantains and bananas', es: 'Un adulto mayor recibiendo una caja de plátanos y bananos' },
+  { src: '/images/entregas/voluntarios-camion.webp', en: 'Volunteers unloading food from the truck', es: 'Voluntarios descargando alimentos del camión' },
+  { src: '/images/entregas/cajas-aguacates-camion.webp', en: 'Boxes of avocados and fresh produce on the truck', es: 'Cajas de aguacates y productos frescos en el camión' },
+  { src: '/images/entregas/fila-atardecer.webp', en: 'Residents waiting for the food distribution at sunset', es: 'Residentes esperando la distribución de alimentos al atardecer' },
+];
+
 // Each program stores English and Spanish text side by side.
 const programs = [
   {
     id: 'food',
-    image: '/images/food.webp',
+    image: '/images/entregas/voluntario-pulgar-arriba.webp',
     en: {
       title: 'Food Security Deliveries',
       summary: 'Regular grocery deliveries so no senior goes hungry at the end of the month.',
@@ -136,6 +145,13 @@ export default function Programs() {
                 <Link to="/volunteer" className="rounded-xl px-5 py-3 font-bold text-emerald-700 border border-emerald-200 hover:bg-emerald-50">{t('Volunteer', 'Sea voluntario')}</Link>
               </div>
             </div>
+            {p.id === 'food' && (
+              <div className="md:col-span-2 order-last grid grid-cols-2 md:grid-cols-3 gap-4">
+                {foodGallery.map((g) => (
+                  <img key={g.src} src={g.src} alt={lang === 'es' ? g.es : g.en} width="768" height="1024" loading="lazy" decoding="async" className="w-full h-64 sm:h-72 object-cover rounded-2xl shadow-md" />
+                ))}
+              </div>
+            )}
           </article>
         ))}
       </div>

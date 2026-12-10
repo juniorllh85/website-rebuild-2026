@@ -23,7 +23,7 @@ export const helpCards = [
     desc: "Regular delivery of essential groceries to protect nutrition and stability.",
     descEs: "Entrega regular de alimentos esenciales para proteger la nutrición y la estabilidad.",
     icon: "🍱",
-    image: "/images/food.webp",
+    image: "/images/entregas/voluntario-seleccionando-frutas.webp",
   },
   {
     title: "Personal Hygiene",

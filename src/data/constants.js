@@ -86,4 +86,4 @@ export const servicePills = [
   { icon: '📊', label: 'Full Transparency', labelEs: 'Transparencia total' },
 ];
 
-export const donationAmounts = [15, 25, 50, 100];
+export const donationAmounts = [1, 5, 10, 15, 25, 50, 100];

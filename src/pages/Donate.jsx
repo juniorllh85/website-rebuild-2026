@@ -4,6 +4,9 @@ import { Link, useSeo, useT } from '../router';
 import { ORG } from '../data/site';
 
 const amounts = [
+  { v: 1, en: 'Every dollar counts', es: 'Cada dólar cuenta' },
+  { v: 5, en: 'Helps put food on a senior\'s table', es: 'Ayuda a poner comida en la mesa de un adulto mayor' },
+  { v: 10, en: 'Supports our weekly food deliveries', es: 'Apoya nuestras entregas semanales de alimentos' },
   { v: 15, en: 'One hygiene & dignity kit', es: 'Un kit de higiene y dignidad' },
   { v: 25, en: 'A week of groceries for one senior', es: 'Una semana de alimentos para un adulto mayor' },
   { v: 50, en: 'A month of groceries for one senior', es: 'Un mes de víveres para un adulto mayor' },
@@ -33,7 +36,7 @@ export default function Donate() {
           <div className="grid grid-cols-2 gap-3 mb-6">
             {amounts.map((a) => (
               <button key={a.v} type="button" id={`donate-amount-${a.v}`} onClick={() => setAmount(a.v)} aria-pressed={amount === a.v}
-                className={`rounded-2xl border-2 p-4 text-left transition ${amount === a.v ? 'border-emerald-600 bg-emerald-50' : 'border-slate-200 hover:border-emerald-300'}`}>
+                className={`rounded-2xl border-2 p-4 text-left transition ${a.v === 100 ? 'col-span-2' : ''} ${amount === a.v ? 'border-emerald-600 bg-emerald-50' : 'border-slate-200 hover:border-emerald-300'}`}>
                 <div className="text-2xl font-black text-slate-900">${a.v}</div>
                 <div className="text-xs text-slate-600">{t(a.en, a.es)}</div>
               </button>

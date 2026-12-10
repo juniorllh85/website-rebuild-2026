@@ -14,7 +14,7 @@ export default function Home({ onDonateClick, onFormModalOpen }) {
   useSeo({
     path: '/',
     title: t('The Golden Years Foundation | Caring for Seniors in Miami-Dade', 'The Golden Years Foundation | Cuidando a los adultos mayores de Miami-Dade'),
-    description: t('The Golden Years Foundation is a 501(c)(3) nonprofit (EIN 35-2905128) delivering food, medicine support, hygiene kits and companionship to isolated seniors in Miami-Dade, FL. Donate, volunteer or request help.', 'The Golden Years Foundation es una organización sin fines de lucro 501(c)(3) (EIN 35-2905128) que lleva alimentos, apoyo con medicamentos, kits de higiene y compañía a adultos mayores aislados en Miami-Dade, FL. Done, sea voluntario o solicite ayuda.'),
+    description: t('The Golden Years Foundation is a 501(c)(3) nonprofit (EIN 35-2905128) delivering food, hygiene kits and companionship to isolated seniors in Miami-Dade, FL. Donate, volunteer or request help.', 'The Golden Years Foundation es una organización sin fines de lucro 501(c)(3) (EIN 35-2905128) que lleva alimentos, kits de higiene y compañía a adultos mayores aislados en Miami-Dade, FL. Done, sea voluntario o solicite ayuda.'),
   });
   return (
     <>

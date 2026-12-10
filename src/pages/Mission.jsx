@@ -9,14 +9,13 @@ export default function Mission() {
     path: '/mission',
     title: t('Our Mission & Vision | The Golden Years Foundation', 'Nuestra Misión y Visión | The Golden Years Foundation'),
     description: t(
-      'Our mission is to end loneliness, isolation and unmet basic needs among seniors in Miami-Dade through food security, medicine support, hygiene and companionship.',
-      'Nuestra misión es acabar con la soledad, el aislamiento y las necesidades básicas insatisfechas de los adultos mayores en Miami-Dade mediante seguridad alimentaria, apoyo con medicamentos, higiene y compañía.'
+      'Our mission is to end loneliness, isolation and unmet basic needs among seniors in Miami-Dade through food security, hygiene and companionship.',
+      'Nuestra misión es acabar con la soledad, el aislamiento y las necesidades básicas insatisfechas de los adultos mayores en Miami-Dade mediante seguridad alimentaria, higiene y compañía.'
     ),
   });
 
   const goals = [
     [t('Food security', 'Seguridad alimentaria'), t('No senior in our buildings goes hungry at the end of the month.', 'Ningún adulto mayor en nuestros edificios pasa hambre a fin de mes.')],
-    [t('Health continuity', 'Continuidad en la salud'), t('Seniors keep taking their medications and understand their benefits.', 'Los adultos mayores siguen tomando sus medicamentos y entienden sus beneficios.')],
     [t('Dignity & hygiene', 'Dignidad e higiene'), t('Every resident has the basic personal care supplies they need.', 'Cada residente tiene los artículos básicos de cuidado personal que necesita.')],
     [t('Connection', 'Conexión'), t('Every senior has at least one person who checks on them every week.', 'Cada adulto mayor tiene al menos una persona que está pendiente de él o ella cada semana.')],
   ];
@@ -32,8 +31,8 @@ export default function Mission() {
           <p className="text-xs font-black uppercase tracking-widest text-emerald-400 mb-3">{t('Mission statement', 'Declaración de misión')}</p>
           <p className="text-2xl font-bold leading-snug">
             {t(
-              'To improve the quality of life of low-income and isolated seniors in Miami-Dade County by delivering food, medicine support, hygiene essentials and consistent companionship — with dignity, respect and love.',
-              'Mejorar la calidad de vida de los adultos mayores de bajos ingresos y aislados del condado de Miami-Dade, llevándoles alimentos, apoyo con medicamentos, artículos de higiene y compañía constante, con dignidad, respeto y amor.'
+              'To improve the quality of life of low-income and isolated seniors in Miami-Dade County by delivering food, hygiene essentials and consistent companionship — with dignity, respect and love.',
+              'Mejorar la calidad de vida de los adultos mayores de bajos ingresos y aislados del condado de Miami-Dade, llevándoles alimentos, artículos de higiene y compañía constante, con dignidad, respeto y amor.'
             )}
           </p>
         </div>
@@ -41,8 +40,8 @@ export default function Mission() {
         <h2 className="text-3xl font-extrabold text-slate-900 pt-4">{t('Why it matters', 'Por qué es importante')}</h2>
         <p>
           {t(
-            'Social isolation is not just sad — it is dangerous. Public health research links chronic loneliness in older adults to higher risks of depression, heart disease, dementia and early death. When isolation combines with a fixed income, seniors are often forced to choose between groceries, rent and prescriptions.',
-            'El aislamiento social no solo es triste: es peligroso. Las investigaciones de salud pública relacionan la soledad crónica en los adultos mayores con mayores riesgos de depresión, enfermedades del corazón, demencia y muerte prematura. Cuando el aislamiento se combina con un ingreso fijo, los adultos mayores a menudo se ven obligados a elegir entre la comida, la renta y sus recetas médicas.'
+            'Social isolation is not just sad — it is dangerous. Public health research links chronic loneliness in older adults to higher risks of depression, heart disease, dementia and early death. When isolation combines with a fixed income, seniors are often forced to choose between groceries and rent.',
+            'El aislamiento social no solo es triste: es peligroso. Las investigaciones de salud pública relacionan la soledad crónica en los adultos mayores con mayores riesgos de depresión, enfermedades del corazón, demencia y muerte prematura. Cuando el aislamiento se combina con un ingreso fijo, los adultos mayores a menudo se ven obligados a elegir entre la comida y la renta.'
           )}
         </p>
         <p>

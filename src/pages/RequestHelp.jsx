@@ -8,7 +8,7 @@ export default function RequestHelp() {
   useSeo({
     path: '/request-help',
     title: t('Request Help for a Senior | The Golden Years Foundation', 'Solicite ayuda para un adulto mayor | The Golden Years Foundation'),
-    description: t('Seniors in Miami-Dade can request free groceries, hygiene kits, medicine support, benefits guidance or a friendly visitor. Family members and caregivers may apply too.', 'Los adultos mayores de Miami-Dade pueden solicitar alimentos gratuitos, kits de higiene, apoyo con medicamentos, orientación sobre beneficios o un visitante amigable. Familiares y cuidadores también pueden solicitarlo.'),
+    description: t('Seniors in Miami-Dade can request free groceries, hygiene kits, benefits guidance or a friendly visitor. Family members and caregivers may apply too.', 'Los adultos mayores de Miami-Dade pueden solicitar alimentos gratuitos, kits de higiene, orientación sobre beneficios o un visitante amigable. Familiares y cuidadores también pueden solicitarlo.'),
   });
 
   return (
@@ -23,7 +23,6 @@ export default function RequestHelp() {
           <ul className="space-y-3">
             <li>🛒 {t('Groceries and food deliveries', 'Alimentos y entregas de comida')}</li>
             <li>🧼 {t('Hygiene and personal care kits', 'Kits de higiene y cuidado personal')}</li>
-            <li>💊 {t('Help getting medications and vitamins', 'Ayuda para obtener medicamentos y vitaminas')}</li>
             <li>📄 {t('Understanding Medicare, Medicaid, Social Security and SNAP', 'Orientación sobre Medicare, Medicaid, Seguro Social y SNAP (cupones de alimentos)')}</li>
             <li>☕ {t('A friendly visitor or weekly phone call', 'Un visitante amigable o una llamada semanal')}</li>
           </ul>
@@ -42,7 +41,7 @@ export default function RequestHelp() {
             { name: 'phone', label: t('Phone', 'Teléfono'), type: 'tel', required: true },
             { name: 'email', label: t('Email (optional)', 'Correo electrónico (opcional)'), type: 'email' },
             { name: 'address', label: t('Neighborhood / building in Miami-Dade', 'Vecindario / edificio en Miami-Dade'), required: true, full: true },
-            { name: 'need', label: t('Type of help needed', 'Tipo de ayuda que necesita'), type: 'select', required: true, full: true, options: [t('Food', 'Alimentos'), t('Hygiene kit', 'Kit de higiene'), t('Medicine support', 'Apoyo con medicamentos'), t('Benefits guidance', 'Orientación sobre beneficios'), t('Companionship', 'Compañía'), t('Other', 'Otro')] },
+            { name: 'need', label: t('Type of help needed', 'Tipo de ayuda que necesita'), type: 'select', required: true, full: true, options: [t('Food', 'Alimentos'), t('Hygiene kit', 'Kit de higiene'), t('Benefits guidance', 'Orientación sobre beneficios'), t('Companionship', 'Compañía'), t('Other', 'Otro')] },
             { name: 'requester', label: t('I am…', 'Yo soy…'), type: 'select', required: true, options: [t('The senior', 'El adulto mayor'), t('Family member', 'Familiar'), t('Caregiver / social worker', 'Cuidador / trabajador social'), t('Neighbor / friend', 'Vecino / amigo')] },
             { name: 'language', label: t('Preferred language', 'Idioma preferido'), type: 'select', options: [t('English', 'Inglés'), 'Español', t('Other', 'Otro')] },
             { name: 'details', label: t('Tell us more about the situation', 'Cuéntenos más sobre la situación'), type: 'textarea', full: true },

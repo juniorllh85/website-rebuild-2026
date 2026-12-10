@@ -45,7 +45,7 @@ const posts = [
   {
     id: 14,
     category: 'Resources',
-    image: '/images/medicine.webp',
+    image: '/images/volunteer.webp',
     en: {
       date: 'October 10, 2026',
       title: 'Medicare Open Enrollment Starts October 15: A Checklist for Seniors',
@@ -164,14 +164,14 @@ const posts = [
       date: 'February 3, 2024',
       title: '2,400+ Deliveries and Counting: Our Journey So Far',
       excerpt:
-        'From food packages and hygiene kits to medicine support and companionship — our team of dedicated volunteers has completed over 2,400 deliveries to seniors in Miami-Dade. Here\'s a look at the numbers behind our mission.',
+        'From food packages and hygiene kits to companionship — our team of dedicated volunteers has completed over 2,400 deliveries to seniors in Miami-Dade. Here\'s a look at the numbers behind our mission.',
       readTime: '4 min read',
     },
     es: {
       date: '3 de febrero de 2024',
       title: 'Más de 2,400 entregas y contando: nuestro recorrido hasta ahora',
       excerpt:
-        'Desde paquetes de alimentos y kits de higiene hasta apoyo con medicamentos y compañía — nuestro equipo de voluntarios dedicados ha completado más de 2,400 entregas a adultos mayores en Miami-Dade. Aquí le mostramos las cifras detrás de nuestra misión.',
+        'Desde paquetes de alimentos y kits de higiene hasta compañía — nuestro equipo de voluntarios dedicados ha completado más de 2,400 entregas a adultos mayores en Miami-Dade. Aquí le mostramos las cifras detrás de nuestra misión.',
       readTime: '4 min de lectura',
     },
   },
@@ -202,21 +202,21 @@ const posts = [
       date: 'December 1, 2023',
       title: 'Why We Started: The Crisis of Senior Isolation in Miami-Dade',
       excerpt:
-        'Over 40% of seniors in the United States report feeling lonely on a regular basis. In Miami-Dade, thousands of elders live without family support, adequate nutrition, or access to medicine. This is why The Golden Years Foundation exists.',
+        'Over 40% of seniors in the United States report feeling lonely on a regular basis. In Miami-Dade, thousands of elders live without family support or adequate nutrition. This is why The Golden Years Foundation exists.',
       readTime: '5 min read',
     },
     es: {
       date: '1 de diciembre de 2023',
       title: 'Por qué empezamos: la crisis del aislamiento de los adultos mayores en Miami-Dade',
       excerpt:
-        'Más del 40% de los adultos mayores en los Estados Unidos dicen sentirse solos con frecuencia. En Miami-Dade, miles de adultos mayores viven sin apoyo familiar, sin una nutrición adecuada o sin acceso a medicamentos. Por eso existe The Golden Years Foundation.',
+        'Más del 40% de los adultos mayores en los Estados Unidos dicen sentirse solos con frecuencia. En Miami-Dade, miles de adultos mayores viven sin apoyo familiar o sin una nutrición adecuada. Por eso existe The Golden Years Foundation.',
       readTime: '5 min de lectura',
     },
   },
   {
     id: 7,
     category: 'Resources',
-    image: '/images/medicine.webp',
+    image: '/images/volunteer.webp',
     en: {
       date: 'May 1, 2025',
       title: 'Medicare 2025: Key Changes Every Senior Needs to Know',
@@ -235,7 +235,7 @@ const posts = [
   {
     id: 8,
     category: 'Resources',
-    image: '/images/vitamins.webp',
+    image: '/images/volunteers_white.webp',
     en: {
       date: 'April 15, 2025',
       title: 'Social Security 2025: COLA Increase and What It Means for You',

@@ -19,7 +19,7 @@ export default function Testimonials({ onDonateClick }) {
     {
       id: 2,
       name: tr("Alberto G., 76 years", "Alberto G., 76 años"),
-      text: tr("I used to skip meals to make my medication copay last. Since the foundation started bringing groceries, I no longer have to choose between eating and my heart medicine. I've gained back 8 pounds and my doctor says my labs are the best in five years. I feel like I have a future again.", "Yo me saltaba comidas para que me alcanzara el copago de las medicinas. Desde que la fundación empezó a traerme alimentos, ya no tengo que escoger entre comer y mi medicina del corazón. Recuperé 8 libras y mi médico dice que mis análisis son los mejores en cinco años. Siento que tengo futuro otra vez."),
+      text: tr("I used to skip meals to make my money last. Since the foundation started bringing groceries, I no longer have to choose between eating and paying my bills. I've gained back 8 pounds and my doctor says my labs are the best in five years. I feel like I have a future again.", "Yo me saltaba comidas para que me alcanzara el dinero. Desde que la fundación empezó a traerme alimentos, ya no tengo que escoger entre comer y pagar mis cuentas. Recuperé 8 libras y mi médico dice que mis análisis son los mejores en cinco años. Siento que tengo futuro otra vez."),
       initials: "AG",
       location: tr("Pilot Building · Miami-Dade", "Edificio piloto · Miami-Dade"),
       image: "/images/food.webp",
@@ -45,16 +45,6 @@ export default function Testimonials({ onDonateClick }) {
       image: "/images/hygiene.webp",
       badge: tr("🧼 Dignity Kits", "🧼 Kits de dignidad"),
       color: "amber"
-    },
-    {
-      id: 5,
-      name: tr("Rosa P., 73 years", "Rosa P., 73 años"),
-      initials: "RP",
-      location: tr("Pilot Building · Miami-Dade", "Edificio piloto · Miami-Dade"),
-      text: tr("My insulin was costing me $240 a month. I was rationing my doses — which my doctor told me was extremely dangerous. The foundation stepped in and covered the gap. Three months later my A1C dropped from 9.8 to 7.1. My doctor said it's like I have a personal advocate watching over me. I do — and I thank God for them every day.", "La insulina me costaba $240 al mes. Estaba racionando las dosis, algo que mi médico me dijo que era sumamente peligroso. La fundación me ayudó a cubrir la diferencia. Tres meses después, mi A1C bajó de 9.8 a 7.1. Mi médico dice que es como tener a alguien que vela por mí. Y así es: le doy gracias a Dios por ellos todos los días."),
-      image: "/images/medicine.webp",
-      badge: tr("💊 Medicine Support", "💊 Apoyo con medicamentos"),
-      color: "rose"
     },
     {
       id: 6,

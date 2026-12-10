@@ -66,7 +66,6 @@ export default function FormModal({ type, onClose, onSubmit }) {
                     <option value="">{t("Select the type of product...", "Seleccione el tipo de producto...")}</option>
                     <option value="alimentos">{t("Non-perishable food (boxes, cans, grains)", "Alimentos no perecederos (cajas, latas, granos)")}</option>
                     <option value="higiene">{t("Personal hygiene products (diapers, soap)", "Productos de higiene personal (pañales, jabón)")}</option>
-                    <option value="medicinas">{t("Supplements / Light medical equipment", "Suplementos / Equipo médico ligero")}</option>
                     <option value="otros">{t("Other (Please specify below)", "Otro (por favor especifique abajo)")}</option>
                   </select>
                 </label>

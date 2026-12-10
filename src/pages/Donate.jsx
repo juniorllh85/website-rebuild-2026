@@ -6,7 +6,7 @@ import { ORG } from '../data/site';
 const amounts = [
   { v: 15, en: 'One hygiene & dignity kit', es: 'Un kit de higiene y dignidad' },
   { v: 25, en: 'A week of groceries for one senior', es: 'Una semana de alimentos para un adulto mayor' },
-  { v: 50, en: 'A month of vitamins for two seniors', es: 'Un mes de vitaminas para dos adultos mayores' },
+  { v: 50, en: 'A month of groceries for one senior', es: 'Un mes de víveres para un adulto mayor' },
   { v: 100, en: 'A birthday celebration for a whole floor', es: 'Una celebración de cumpleaños para todo un piso' },
 ];
 
@@ -17,8 +17,8 @@ export default function Donate() {
     path: '/donate',
     title: t('Donate to Help Seniors in Miami-Dade | The Golden Years Foundation', 'Done para ayudar a adultos mayores en Miami-Dade | The Golden Years Foundation'),
     description: t(
-      `Make a secure, tax-deductible donation to The Golden Years Foundation (501(c)(3), EIN ${ORG.ein}). Your gift provides food, medicine support and companionship to seniors.`,
-      `Haga una donación segura y deducible de impuestos a The Golden Years Foundation (501(c)(3), EIN ${ORG.ein}). Su aporte brinda alimentos, apoyo con medicamentos y compañía a adultos mayores.`
+      `Make a secure, tax-deductible donation to The Golden Years Foundation (501(c)(3), EIN ${ORG.ein}). Your gift provides food and companionship to seniors.`,
+      `Haga una donación segura y deducible de impuestos a The Golden Years Foundation (501(c)(3), EIN ${ORG.ein}). Su aporte brinda alimentos y compañía a adultos mayores.`
     ),
   });
 
@@ -56,7 +56,7 @@ export default function Donate() {
 
         <div className="space-y-6 text-slate-700">
           <h2 className="text-2xl font-extrabold text-slate-900">{t('Where your money goes', 'A dónde va su dinero')}</h2>
-          <p>{t('Your donation funds direct services for seniors in our Miami-Dade pilot complex: groceries, hygiene supplies, vitamins and over-the-counter health items, and celebrations that fight isolation. Our volunteers donate their time, keeping overhead low.', 'Su donación financia servicios directos para adultos mayores en nuestro complejo piloto de Miami-Dade: alimentos, artículos de higiene, vitaminas y productos de salud de venta libre, y celebraciones que combaten el aislamiento. Nuestros voluntarios donan su tiempo, lo que mantiene bajos los gastos administrativos.')}</p>
+          <p>{t('Your donation funds direct services for seniors in our Miami-Dade pilot complex: groceries, hygiene supplies and celebrations that fight isolation. Our volunteers donate their time, keeping overhead low.', 'Su donación financia servicios directos para adultos mayores en nuestro complejo piloto de Miami-Dade: alimentos, artículos de higiene y celebraciones que combaten el aislamiento. Nuestros voluntarios donan su tiempo, lo que mantiene bajos los gastos administrativos.')}</p>
           <h3 className="text-xl font-extrabold text-slate-900">{t('Other ways to give', 'Otras formas de ayudar')}</h3>
           <ul className="space-y-2">
             <li>📦 <strong>{t('In-kind donations', 'Donaciones en especie')}</strong> — {t('non-perishable food, hygiene items, adult diapers.', 'alimentos no perecederos, artículos de higiene, pañales para adultos.')} <Link to="/contact" className="text-emerald-700 underline">{t('Contact us', 'Contáctenos')}</Link> {t('to arrange drop-off.', 'para coordinar la entrega.')}</li>

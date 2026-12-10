@@ -51,7 +51,7 @@ export default function Hero({ onDonateClick }) {
 
           {/* Subheadline */}
           <p className="mt-6 max-w-2xl text-lg sm:text-xl leading-relaxed" style={{ color: 'rgba(203,213,225,0.85)' }}>
-            {t('We rescue our seniors from ', 'Rescatamos a nuestros adultos mayores de ')}<strong className="text-white">{t('loneliness, isolation, and depression', 'la soledad, el aislamiento y la depresión')}</strong>{t('. Through food, medicine, dignity, and love — we transform gray homes into spaces of celebration and true joy.', '. Con alimentos, medicinas, dignidad y amor, transformamos hogares grises en espacios de celebración y verdadera alegría.')}
+            {t('We rescue our seniors from ', 'Rescatamos a nuestros adultos mayores de ')}<strong className="text-white">{t('loneliness, isolation, and depression', 'la soledad, el aislamiento y la depresión')}</strong>{t('. Through food, dignity, and love — we transform gray homes into spaces of celebration and true joy.', '. Con alimentos, dignidad y amor, transformamos hogares grises en espacios de celebración y verdadera alegría.')}
           </p>
 
           {/* CTA Buttons */}

@@ -30,7 +30,7 @@ export default function Metrics({ onFormModalOpen, onDonateClick }) {
             </span>
           </h2>
           <p className="text-lg leading-relaxed" style={{ color: 'rgba(203,213,225,0.8)' }}>
-            {t('For our donors, clear and honest numbers. For our seniors, real companionship, dignity, help with their medicines — and the certainty that ', 'Para nuestros donantes, cifras claras y honestas. Para nuestros adultos mayores, compañía real, dignidad, ayuda con sus medicinas y la certeza de que ')}<strong className="text-white">{t('they are not a burden, they have us.', 'no son una carga: nos tienen a nosotros.')}</strong>
+            {t('For our donors, clear and honest numbers. For our seniors, real companionship, dignity — and the certainty that ', 'Para nuestros donantes, cifras claras y honestas. Para nuestros adultos mayores, compañía real, dignidad y la certeza de que ')}<strong className="text-white">{t('they are not a burden, they have us.', 'no son una carga: nos tienen a nosotros.')}</strong>
           </p>
         </div>
 
@@ -64,7 +64,7 @@ export default function Metrics({ onFormModalOpen, onDonateClick }) {
           </div>
 
           {/* 3 - Dignity Kits */}
-          <div className="group relative rounded-3xl overflow-hidden cursor-pointer" style={{ minHeight: '24rem' }} onClick={handleCardClick}>
+          <div className="group relative rounded-3xl overflow-hidden cursor-pointer lg:col-span-2" style={{ minHeight: '24rem' }} onClick={handleCardClick}>
             <img src="/images/hygiene.webp" alt={t('Dignity Kits', 'Kits de dignidad')} className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110" />
             <div className="absolute inset-0 transition-all duration-500" style={{ background: 'linear-gradient(to top, rgba(5,10,20,0.96) 0%, rgba(5,10,20,0.45) 50%, rgba(5,10,20,0.2) 100%)' }} />
             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style={{ background: 'linear-gradient(to top, rgba(59,130,246,0.25) 0%, rgba(5,10,20,0.5) 100%)' }} />
@@ -72,18 +72,6 @@ export default function Metrics({ onFormModalOpen, onDonateClick }) {
               <div className="w-12 h-12 rounded-2xl flex items-center justify-center text-xl mb-4 transform group-hover:-translate-y-1 transition-transform duration-300" style={{ background: 'rgba(59,130,246,0.2)', border: '1px solid rgba(96,165,250,0.3)', boxShadow: '0 0 20px rgba(59,130,246,0.3)' }}>🧼</div>
               <h3 className="text-lg font-extrabold text-white mb-2">{t('Dignity Kits', 'Kits de dignidad')}</h3>
               <p className="text-sm leading-relaxed " style={{ color: 'rgba(148,163,184,0.9)' }}>{t('Personal hygiene kits to maintain health, well-being, and outward dignity with every distribution cycle.', 'Kits de higiene personal para mantener la salud, el bienestar y la dignidad en cada ciclo de entrega.')}</p>
-            </div>
-          </div>
-
-          {/* 4 - Medical Continuity */}
-          <div className="group relative rounded-3xl overflow-hidden cursor-pointer" style={{ minHeight: '24rem' }} onClick={handleCardClick}>
-            <img src="/images/vitamins.webp" alt={t('Medical Continuity', 'Continuidad médica')} className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110" />
-            <div className="absolute inset-0 transition-all duration-500" style={{ background: 'linear-gradient(to top, rgba(5,10,20,0.96) 0%, rgba(5,10,20,0.45) 50%, rgba(5,10,20,0.2) 100%)' }} />
-            <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style={{ background: 'linear-gradient(to top, rgba(239,68,68,0.25) 0%, rgba(5,10,20,0.5) 100%)' }} />
-            <div className="absolute inset-0 p-7 flex flex-col justify-end">
-              <div className="w-12 h-12 rounded-2xl flex items-center justify-center text-xl mb-4 transform group-hover:-translate-y-1 transition-transform duration-300" style={{ background: 'rgba(239,68,68,0.2)', border: '1px solid rgba(252,165,165,0.3)', boxShadow: '0 0 20px rgba(239,68,68,0.3)' }}>💊</div>
-              <h3 className="text-lg font-extrabold text-white mb-2">{t('Medical Continuity', 'Continuidad médica')}</h3>
-              <p className="text-sm leading-relaxed " style={{ color: 'rgba(148,163,184,0.9)' }}>{t('We prevent critical treatment interruptions by supporting co-pays for their vital medicines every month.', 'Evitamos interrupciones críticas en sus tratamientos ayudando cada mes con los copagos de sus medicinas esenciales.')}</p>
             </div>
           </div>
 
@@ -182,7 +170,7 @@ export default function Metrics({ onFormModalOpen, onDonateClick }) {
           <div className="w-full lg:w-72 rounded-2xl p-7 grid gap-4" style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.08)' }}>
             {[
               { color: '#34d399', glow: 'rgba(52,211,153,0.5)', label: t('Reach: Physical Goals', 'Alcance: metas físicas') },
-              { color: '#60a5fa', glow: 'rgba(96,165,250,0.5)', label: t('Quality: Medical Intervention', 'Calidad: intervención médica') },
+              { color: '#60a5fa', glow: 'rgba(96,165,250,0.5)', label: t('Quality: Daily Dignity', 'Calidad: dignidad diaria') },
               { color: '#f472b6', glow: 'rgba(244,114,182,0.5)', label: t('Wellness: Mental Health', 'Bienestar: salud mental') },
             ].map(item => (
               <div key={item.label} className="flex items-center gap-4">

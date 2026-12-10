@@ -26,14 +26,6 @@ export const helpCards = [
     image: "/images/food.webp",
   },
   {
-    title: "Medicine Support",
-    titleEs: "Apoyo con medicamentos",
-    desc: "Support for access and continuity of medications, reducing preventable crises.",
-    descEs: "Apoyo para el acceso y la continuidad de los medicamentos, reduciendo crisis que se pueden prevenir.",
-    icon: "💊",
-    image: "/images/vitamins.webp",
-  },
-  {
     title: "Personal Hygiene",
     titleEs: "Higiene personal",
     desc: "Hygiene kits to maintain health, dignity, and daily well-being.",
@@ -47,8 +39,8 @@ export const supportCards = [
   {
     title: "In-Kind Donations",
     titleEs: "Donaciones en especie",
-    desc: "Your contribution fuels food deliveries, medicine support, and hygiene kits.",
-    descEs: "Su aporte impulsa las entregas de alimentos, el apoyo con medicamentos y los kits de higiene.",
+    desc: "Your contribution fuels food deliveries and hygiene kits.",
+    descEs: "Su aporte impulsa las entregas de alimentos y los kits de higiene.",
     icon: "❤️",
     type: "donacion_especie",
     image: "/images/donation.webp"
@@ -89,7 +81,6 @@ export const miniImpactStats = [
 
 export const servicePills = [
   { icon: '🍱', label: 'Food Dignity', labelEs: 'Alimentación digna' },
-  { icon: '💊', label: 'Medical Care', labelEs: 'Atención médica' },
   { icon: '🧼', label: 'Hygiene Kits', labelEs: 'Kits de higiene' },
   { icon: '🎂', label: 'Birthdays & Holidays', labelEs: 'Cumpleaños y festividades' },
   { icon: '📊', label: 'Full Transparency', labelEs: 'Transparencia total' },

@@ -42,8 +42,8 @@ export default function Footer() {
             </div>
             <p className="text-sm leading-relaxed max-w-sm mb-6" style={muted}>
               {t(
-                `A ${ORG.legalStatus} serving isolated and low-income seniors in ${ORG.county}, Florida with food, medicine support, hygiene essentials and companionship.`,
-                `Una organización ${ORG.legalStatus} que sirve a adultos mayores aislados y de bajos ingresos en ${ORG.county}, Florida, con alimentos, apoyo con medicamentos, artículos de higiene y compañía.`
+                `A ${ORG.legalStatus} serving isolated and low-income seniors in ${ORG.county}, Florida with food, hygiene essentials and companionship.`,
+                `Una organización ${ORG.legalStatus} que sirve a adultos mayores aislados y de bajos ingresos en ${ORG.county}, Florida, con alimentos, artículos de higiene y compañía.`
               )}
             </p>
 

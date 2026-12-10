@@ -27,28 +27,6 @@ const programs = [
     },
   },
   {
-    id: 'medicine',
-    image: '/images/medicine.webp',
-    en: {
-      title: 'Medicine & Health Support',
-      summary: 'Helping seniors keep up with medications, vitamins and health benefits.',
-      body: [
-        'We help seniors stay on track with their prescriptions by connecting them with pharmacy assistance programs, providing over-the-counter essentials and vitamins, and helping them understand Medicare, Medicaid and Extra Help letters.',
-        'We do not provide medical care ourselves; we connect residents with licensed providers and public programs and remove the small barriers that cause people to stop treatment.',
-      ],
-      impact: 'A $50 donation supplies a month of vitamins and basic health items for two seniors.',
-    },
-    es: {
-      title: 'Apoyo con medicamentos y salud',
-      summary: 'Ayudamos a los adultos mayores a mantenerse al día con sus medicamentos, vitaminas y beneficios de salud.',
-      body: [
-        'Ayudamos a los adultos mayores a seguir al día con sus recetas conectándolos con programas de asistencia farmacéutica, proporcionándoles artículos básicos de venta libre y vitaminas, y ayudándoles a entender las cartas de Medicare, Medicaid y Extra Help.',
-        'No brindamos atención médica directamente; conectamos a los residentes con proveedores autorizados y programas públicos, y eliminamos las pequeñas barreras que hacen que las personas abandonen su tratamiento.',
-      ],
-      impact: 'Una donación de $50 provee un mes de vitaminas y artículos básicos de salud para dos adultos mayores.',
-    },
-  },
-  {
     id: 'hygiene',
     image: '/images/hygiene_donations.webp',
     en: {
@@ -94,7 +72,7 @@ const programs = [
   },
   {
     id: 'benefits',
-    image: '/images/vitamins.webp',
+    image: '/images/volunteers_white.webp',
     en: {
       title: 'Benefits Navigation & Resources',
       summary: 'Guidance on Social Security, Medicare, SNAP and local senior programs.',
@@ -123,8 +101,8 @@ export default function Programs() {
     path: '/programs',
     title: t('Programs & Services for Seniors | The Golden Years Foundation', 'Programas y servicios para adultos mayores | The Golden Years Foundation'),
     description: t(
-      'Food deliveries, medicine and health support, hygiene kits, companionship and benefits navigation for low-income seniors in Miami-Dade, FL.',
-      'Entregas de alimentos, apoyo con medicamentos y salud, kits de higiene, compañía y orientación sobre beneficios para adultos mayores de bajos ingresos en Miami-Dade, FL.'
+      'Food deliveries, hygiene kits, companionship and benefits navigation for low-income seniors in Miami-Dade, FL.',
+      'Entregas de alimentos, kits de higiene, compañía y orientación sobre beneficios para adultos mayores de bajos ingresos en Miami-Dade, FL.'
     ),
   });
 
@@ -133,7 +111,7 @@ export default function Programs() {
   return (
     <>
       <PageHero eyebrow={t('Programs & Services', 'Programas y servicios')} title={t('Practical help, delivered with love', 'Ayuda práctica, entregada con amor')}
-        subtitle={t('Five programs working together to keep Miami-Dade seniors fed, healthy, clean and connected.', 'Cinco programas que trabajan juntos para que los adultos mayores de Miami-Dade estén alimentados, sanos, limpios y acompañados.')}
+        subtitle={t('Four programs working together to keep Miami-Dade seniors fed, clean and connected.', 'Cuatro programas que trabajan juntos para que los adultos mayores de Miami-Dade estén alimentados, limpios y acompañados.')}
         image="/images/hygiene.webp" />
 
       <nav aria-label={t('Programs', 'Programas')} className="sticky top-[68px] z-30 bg-white/95 backdrop-blur border-b">

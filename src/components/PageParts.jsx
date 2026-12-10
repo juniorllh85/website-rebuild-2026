@@ -25,7 +25,7 @@ export function Prose({ children }) {
 export function CtaBand() {
   const t = useT();
   const cards = [
-    { to: '/donate', icon: '❤️', title: t('Donate', 'Donar'), text: t('Fund groceries, medicine support and hygiene kits for a senior in need.', 'Financie alimentos, apoyo con medicamentos y kits de higiene para un adulto mayor necesitado.'), cls: 'from-emerald-600 to-teal-600 text-white', id: 'cta-donate' },
+    { to: '/donate', icon: '❤️', title: t('Donate', 'Donar'), text: t('Fund groceries and hygiene kits for a senior in need.', 'Financie alimentos y kits de higiene para un adulto mayor necesitado.'), cls: 'from-emerald-600 to-teal-600 text-white', id: 'cta-donate' },
     { to: '/volunteer', icon: '🤝', title: t('Volunteer', 'Voluntariado'), text: t('Deliver supplies, visit seniors, or help us behind the scenes.', 'Entregue suministros, visite a adultos mayores o ayúdenos tras bastidores.'), cls: 'from-amber-400 to-amber-500 text-slate-900', id: 'cta-volunteer' },
     { to: '/request-help', icon: '🏠', title: t('Request Help', 'Solicitar Ayuda'), text: t('Are you, or someone you love, a senior in need? We are here for you.', '¿Es usted, o un ser querido, un adulto mayor que necesita ayuda? Estamos aquí para usted.'), cls: 'from-slate-800 to-slate-900 text-white', id: 'cta-request-help' },
   ];

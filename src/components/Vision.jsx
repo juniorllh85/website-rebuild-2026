@@ -23,7 +23,7 @@ export default function Vision() {
             </h2>
 
             <p className="mt-6 text-lg leading-relaxed" style={{ color: 'rgba(203,213,225,0.85)' }}>
-              We are building an unbreakable community network. Our goal is that <strong className="text-white">no senior</strong> ever has to choose between buying food or medicine again. Designed to offer clear <span className="font-bold" style={{ color: '#34d399' }}>Social Return on Investment (ROI)</span> to our sponsors.
+              We are building an unbreakable community network. Our goal is that <strong className="text-white">no senior</strong> ever has to go hungry again. Designed to offer clear <span className="font-bold" style={{ color: '#34d399' }}>Social Return on Investment (ROI)</span> to our sponsors.
             </p>
 
             <div className="mt-10 grid gap-4">

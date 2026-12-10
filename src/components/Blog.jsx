@@ -197,7 +197,7 @@ const posts = [
   {
     id: 6,
     category: 'Mission',
-    image: '/images/events_gathering.webp',
+    image: '/images/entregas/voluntario-explicando-camion.webp',
     en: {
       date: 'December 1, 2023',
       title: 'Why We Started: The Crisis of Senior Isolation in Miami-Dade',

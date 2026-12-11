@@ -5,6 +5,7 @@ import Metrics from '../components/Metrics';
 import HowWeHelp from '../components/HowWeHelp';
 import Testimonials from '../components/Testimonials';
 import Blog from '../components/Blog';
+import Videos from '../components/Videos';
 import DonationSection from '../components/DonationSection';
 import { CtaBand } from '../components/PageParts';
 import { useSeo, useT } from '../router';
@@ -24,6 +25,7 @@ export default function Home({ onDonateClick, onFormModalOpen }) {
       <Metrics onFormModalOpen={onFormModalOpen} onDonateClick={onDonateClick} />
       <CtaBand />
       <Testimonials onDonateClick={onDonateClick} />
+      <Videos />
       <Blog limit={3} />
       <DonationSection onDonateClick={onDonateClick} onFormModalOpen={onFormModalOpen} />
     </>

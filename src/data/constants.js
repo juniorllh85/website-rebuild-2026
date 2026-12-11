@@ -66,6 +66,7 @@ export const supportCards = [
 ];
 
 export const heroCarouselImages = [
+  "/images/entregas/hero-entrega-comunidad.webp",
   "/images/hero.webp",
   "/images/events_thanksgiving.webp",
   "/images/events_mothers_day.webp",

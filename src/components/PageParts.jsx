@@ -52,7 +52,7 @@ export function CtaBand() {
 const inputCls = 'w-full border border-slate-300 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-emerald-300 bg-white';
 
 // Generic inline form posting to /api/send-email. fields: [{name,label,type,required,options,full}]
-export function InlineForm({ type, fields, submitLabel, id }) {
+export function InlineForm({ type, fields, submitLabel, id, successTitle, successText }) {
   const t = useT();
   const lang = useLang();
   const [status, setStatus] = useState('idle');
@@ -81,15 +81,20 @@ export function InlineForm({ type, fields, submitLabel, id }) {
     return (
       <div role="status" className="rounded-3xl bg-emerald-50 border border-emerald-200 p-8 text-center">
         <div className="text-4xl mb-3">✅</div>
-        <h3 className="text-2xl font-extrabold text-emerald-800 mb-2">{t('Thank you! We received your message.', '¡Gracias! Recibimos su mensaje.')}</h3>
-        <p className="text-emerald-900/80">{t('A member of our team will contact you within 2 business days.', 'Un miembro de nuestro equipo se comunicará con usted en un plazo de 2 días hábiles.')}</p>
+        <h3 className="text-2xl font-extrabold text-emerald-800 mb-2">{successTitle ?? t('Thank you! We received your message.', '¡Gracias! Recibimos su mensaje.')}</h3>
+        <p className="text-emerald-900/80">{successText ?? t('A member of our team will contact you within 2 business days.', 'Un miembro de nuestro equipo se comunicará con usted en un plazo de 2 días hábiles.')}</p>
       </div>
     );
   }
 
   return (
     <form id={id} onSubmit={onSubmit} className="grid sm:grid-cols-2 gap-5 rounded-3xl bg-white border border-slate-200 shadow-xl p-6 sm:p-8">
-      {fields.map((f) => (
+      {fields.map((f) => f.type === 'checkbox' ? (
+        <label key={f.name} className="sm:col-span-2 flex items-start gap-3 rounded-xl bg-slate-50 border border-slate-200 p-4 text-sm text-slate-700">
+          <input name={f.name} type="checkbox" value="Yes" required={f.required} className="mt-1 h-5 w-5 shrink-0 accent-emerald-600" />
+          <span>{f.label}{f.required && ' *'}</span>
+        </label>
+      ) : (
         <label key={f.name} className={`grid gap-2 ${f.full ? 'sm:col-span-2' : ''}`}>
           <span className="text-sm font-semibold text-slate-800">{f.label}{f.required && ' *'}</span>
           {f.type === 'textarea' ? (

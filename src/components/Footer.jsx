@@ -23,6 +23,7 @@ export default function Footer() {
         { href: '/donate', label: t('Donate', 'Donar') },
         { href: '/volunteer', label: t('Volunteer', 'Voluntariado') },
         { href: '/request-help', label: t('Request Help', 'Solicitar Ayuda') },
+        { href: '/emergency-help', label: t('Emergency Help', 'Ayuda de emergencia') },
         { href: '/contact', label: t('Contact Us', 'Contáctenos') },
       ],
     },

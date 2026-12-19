@@ -58,6 +58,13 @@ export default function Header() {
         <div className="flex items-center gap-2">
           <LangToggle route={path} lang={lang} className="hidden sm:inline-flex" />
           <Link
+            to="/emergency-help"
+            id="nav-emergency-help"
+            className="hidden lg:inline-flex rounded-xl px-4 py-2.5 text-sm font-black text-white bg-rose-600 hover:bg-rose-500 transition"
+          >
+            🚨 {t('Emergency Help', 'Ayuda urgente')}
+          </Link>
+          <Link
             to="/request-help"
             id="nav-request-help"
             className="hidden md:inline-flex rounded-xl px-4 py-2.5 text-sm font-bold text-emerald-700 border border-emerald-200 hover:bg-emerald-50 transition"
@@ -100,6 +107,9 @@ export default function Header() {
                 {label(link)}
               </Link>
             ))}
+            <Link to="/emergency-help" onClick={() => setMobileOpen(false)} className="mt-2 text-center rounded-xl py-3 text-sm font-black text-white bg-rose-600">
+              🚨 {t('Emergency Help', 'Ayuda urgente')}
+            </Link>
             <div className="grid grid-cols-2 gap-2 mt-2">
               <Link to="/request-help" onClick={() => setMobileOpen(false)} className="text-center rounded-xl py-3 text-sm font-bold text-emerald-700 border border-emerald-200">
                 {t('Request Help', 'Pedir ayuda')}

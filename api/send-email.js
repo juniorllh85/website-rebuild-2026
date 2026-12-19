@@ -38,6 +38,9 @@ export default async function handler(req, res) {
     case 'solicitud_ayuda':
       subject = 'NEW HELP REQUEST from a senior - TGYF';
       break;
+    case 'ayuda_emergencia':
+      subject = '🚨 EMERGENCY HELP REQUEST - TGYF' + (data && data.urgency ? ' (' + data.urgency + ')' : '');
+      break;
     case 'contacto':
       subject = 'New Contact Message - TGYF';
       break;
@@ -82,10 +85,24 @@ export default async function handler(req, res) {
 
     // 2. Send cordial auto-reply to the user (if email is provided)
     const userEmail = data.email || data.contact;
-    const userName = data.fullName || data.name || 'Friend';
+    const userName = esc(data.fullName || data.firstName || data.name || 'Friend');
+    const isHelpRequest = type === 'ayuda_emergencia' || type === 'solicitud_ayuda';
+    const isEs = String(data.site_language || '').startsWith('ES');
 
     if (userEmail && userEmail.includes('@')) {
-      const autoReplyHtml = `
+      const autoReplyHtml = isHelpRequest ? `
+        <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #1e293b;">
+          <div style="background: #059669; padding: 30px; text-align: center; border-radius: 12px 12px 0 0;">
+            <h1 style="color: white; margin: 0; font-size: 22px;">${isEs ? 'Recibimos su solicitud' : 'We received your request'}</h1>
+          </div>
+          <div style="padding: 30px; border: 1px solid #e2e8f0; border-top: none; border-radius: 0 0 12px 12px; line-height: 1.6;">
+            <p>${isEs ? 'Hola' : 'Hello'} <strong>${userName}</strong>,</p>
+            <p>${isEs ? 'Recibimos su solicitud de ayuda en <strong>The Golden Years Foundation</strong>. Nuestro equipo la revisará y se comunicará con usted lo antes posible.' : 'We received your help request at <strong>The Golden Years Foundation</strong>. Our team will review it and contact you as soon as possible.'}</p>
+            <p>${isEs ? 'Si su situación pone en riesgo su vida, llame al <strong>911</strong>. También puede llamarnos al <strong>786-442-5540</strong>.' : 'If your situation is life-threatening, call <strong>911</strong>. You can also call us at <strong>786-442-5540</strong>.'}</p>
+            <p style="margin-top: 20px;">${isEs ? 'Con cariño' : 'With care'},<br><strong>The Golden Years Foundation</strong></p>
+          </div>
+        </div>
+      ` : `
         <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #1e293b;">
           <div style="background: #059669; padding: 30px; text-align: center; border-radius: 12px 12px 0 0;">
             <h1 style="color: white; margin: 0; font-size: 24px;">¡Gracias por tu gran corazón! ❤️</h1>
@@ -116,7 +133,7 @@ export default async function handler(req, res) {
         body: JSON.stringify({
           sender: { name: "The Golden Years Foundation", email: "thegoldenyearsfoundation@gmail.com" },
           to: [{ email: userEmail }],
-          subject: "¡Gracias por contactar a The Golden Years Foundation!",
+          subject: isHelpRequest ? (isEs ? 'Recibimos su solicitud - The Golden Years Foundation' : 'We received your request - The Golden Years Foundation') : "¡Gracias por contactar a The Golden Years Foundation!",
           htmlContent: autoReplyHtml,
         }),
       });

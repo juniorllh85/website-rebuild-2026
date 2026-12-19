@@ -1,6 +1,6 @@
 import React from 'react';
 import { PageHero, InlineForm } from '../components/PageParts';
-import { useSeo, useT } from '../router';
+import { Link, useSeo, useT } from '../router';
 import { ORG } from '../data/site';
 
 export default function RequestHelp() {
@@ -31,7 +31,7 @@ export default function RequestHelp() {
             <p>{t('Call us at', 'Llámenos al')} <a className="underline font-bold" href={ORG.phoneLink}>{ORG.phone}</a> {t('(English & Español).', '(inglés y español).')}</p>
           </div>
           <div className="rounded-2xl bg-rose-50 border border-rose-200 p-5 text-rose-900">
-            <strong>{t('Emergency?', '¿Emergencia?')}</strong> {t('Call', 'Llame al')} <a href="tel:911" className="underline font-bold">911</a>. {t('For the Florida Elder Helpline call', 'Para la Línea de Ayuda para Personas Mayores de Florida (Elder Helpline), llame al')} <a href="tel:18009635337" className="underline font-bold">1-800-963-5337</a>.
+            <strong>{t('Emergency?', '¿Emergencia?')}</strong> {t('Call', 'Llame al')} <a href="tel:911" className="underline font-bold">911</a>. {t('Urgent but not life-threatening? Use our', '¿Urgente pero sin riesgo de vida? Use nuestro')} <Link to="/emergency-help" className="underline font-bold">{t('emergency help form', 'formulario de ayuda urgente')}</Link>. {t('For the Florida Elder Helpline call', 'Para la Línea de Ayuda para Personas Mayores de Florida (Elder Helpline), llame al')} <a href="tel:18009635337" className="underline font-bold">1-800-963-5337</a>.
           </div>
         </div>
         <div className="lg:col-span-3">

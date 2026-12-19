@@ -32,7 +32,7 @@ export const helpCards = [
     descEs: "Ayuda econ\u00f3mica para pagar el tel\u00e9fono, la luz (FPL), la renta y las medicinas que el seguro no cubre.",
     icon: "\ud83d\udcb5",
     emojis: "\ud83d\udcf1 \ud83d\udca1 \ud83c\udfe0",
-    image: null,
+    image: "/images/ayuda-monetaria.webp",
     bullets: [
       ["Phone, FPL (electricity) and rent payments", "Pagos de tel\u00e9fono, FPL (luz) y renta"],
       ["Medicines not covered by insurance", "Medicinas que el seguro no cubre"],

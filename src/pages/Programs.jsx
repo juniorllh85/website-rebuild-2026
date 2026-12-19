@@ -37,7 +37,7 @@ const programs = [
   },
   {
     id: 'financial',
-    image: null,
+    image: '/images/ayuda-monetaria.webp',
     emojis: '📱 💡 🏠',
     en: {
       title: 'Financial Assistance',

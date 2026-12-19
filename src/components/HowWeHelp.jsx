@@ -21,11 +21,18 @@ export default function HowWeHelp() {
             className="group overflow-hidden rounded-3xl border bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col"
           >
             <div 
-              className="h-72 sm:h-80 w-full overflow-hidden relative cursor-pointer"
-              onClick={() => setLightboxImage(c.image)}
+              className={`h-72 sm:h-80 w-full overflow-hidden relative ${c.image ? 'cursor-pointer' : ''}`}
+              onClick={() => c.image && setLightboxImage(c.image)}
             >
+              {c.image ? (<>
               <div className="absolute inset-0 bg-slate-900/10 group-hover:bg-transparent transition duration-300 z-10 pointer-events-none" />
               <img src={c.image} alt={t(c.title, c.titleEs)} className="w-full h-full object-cover group-hover:scale-110 transition duration-700" />
+              </>) : (
+              <div className="w-full h-full flex flex-col items-center justify-center gap-4 text-white" style={{ background: 'linear-gradient(135deg, #065f46 0%, #0d9488 55%, #f59e0b 130%)' }}>
+                <div className="text-6xl tracking-widest" aria-hidden="true">{c.emojis}</div>
+                <div className="text-sm font-black uppercase tracking-[0.25em] opacity-90">{t(c.title, c.titleEs)}</div>
+              </div>
+              )}
             </div>
             <div className="p-8 flex-1 flex flex-col">
               <div className="flex items-center gap-3">
@@ -34,18 +41,16 @@ export default function HowWeHelp() {
               </div>
               <p className="mt-4 text-slate-600 leading-relaxed flex-1">{t(c.desc, c.descEs)}</p>
               <ul className="mt-6 space-y-3 text-sm text-slate-600 border-t pt-6">
-                <li className="flex gap-3 items-start">
-                  <span className="text-emerald-600 shrink-0">✓</span>
-                  <span>{t('Periodic and organized deliveries', 'Entregas periódicas y organizadas')}</span>
-                </li>
-                <li className="flex gap-3 items-start">
-                  <span className="text-emerald-600 shrink-0">✓</span>
-                  <span>{t('Focus on continuity and prevention', 'Enfoque en la continuidad y la prevención')}</span>
-                </li>
-                <li className="flex gap-3 items-start">
-                  <span className="text-emerald-600 shrink-0">✓</span>
-                  <span>{t('Simple and measurable tracking', 'Seguimiento sencillo y medible')}</span>
-                </li>
+                {(c.bullets || [
+                  ['Periodic and organized deliveries', 'Entregas periódicas y organizadas'],
+                  ['Focus on continuity and prevention', 'Enfoque en la continuidad y la prevención'],
+                  ['Simple and measurable tracking', 'Seguimiento sencillo y medible'],
+                ]).map(([en, es]) => (
+                  <li key={en} className="flex gap-3 items-start">
+                    <span className="text-emerald-600 shrink-0">✓</span>
+                    <span>{t(en, es)}</span>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>

@@ -84,6 +84,7 @@ export default function EmergencyHelp() {
                 options: [
                   t('Food', 'Alimentos'),
                   t('Hygiene kit', 'Kit de higiene'),
+                  t('Financial assistance (phone, FPL, rent, medicines not covered by insurance)', 'Ayuda monetaria (teléfono, luz FPL, renta, medicinas que el seguro no cubre)'),
                   t('Clothing or basic household items', 'Ropa o artículos básicos del hogar'),
                   t('Transportation', 'Transporte'),
                   t('Help with documents or benefits (Medicare, SNAP, Social Security)', 'Ayuda con documentos o beneficios (Medicare, SNAP, Seguro Social)'),

@@ -26,6 +26,20 @@ export const helpCards = [
     image: "/images/food.webp",
   },
   {
+    title: "Financial Assistance",
+    titleEs: "Ayuda monetaria",
+    desc: "Financial help with phone bills, FPL electricity, rent and medicines not covered by insurance.",
+    descEs: "Ayuda econ\u00f3mica para pagar el tel\u00e9fono, la luz (FPL), la renta y las medicinas que el seguro no cubre.",
+    icon: "\ud83d\udcb5",
+    emojis: "\ud83d\udcf1 \ud83d\udca1 \ud83c\udfe0",
+    image: null,
+    bullets: [
+      ["Phone, FPL (electricity) and rent payments", "Pagos de tel\u00e9fono, FPL (luz) y renta"],
+      ["Medicines not covered by insurance", "Medicinas que el seguro no cubre"],
+      ["Every request is reviewed by our team", "Cada solicitud es revisada por nuestro equipo"],
+    ],
+  },
+  {
     title: "Personal Hygiene",
     titleEs: "Higiene personal",
     desc: "Hygiene kits to maintain health, dignity, and daily well-being.",

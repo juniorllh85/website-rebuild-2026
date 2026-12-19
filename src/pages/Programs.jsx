@@ -36,6 +36,29 @@ const programs = [
     },
   },
   {
+    id: 'financial',
+    image: null,
+    emojis: '📱 💡 🏠',
+    en: {
+      title: 'Financial Assistance',
+      summary: 'Help paying phone, FPL, rent and medicines not covered by insurance.',
+      body: [
+        'Many seniors live on a fixed income, and a single unexpected bill can put their home, their connection to family and their health at risk. Our financial assistance program helps with phone bills, FPL electricity bills, rent and prescription medicines that are not covered by insurance.',
+        'Every request is reviewed individually by our team. Use our emergency help form to tell us what you need and we will follow up with you.',
+      ],
+      impact: 'Funded by donors like you: every dollar helps keep a senior connected, with the lights on and a roof overhead.',
+    },
+    es: {
+      title: 'Ayuda monetaria',
+      summary: 'Apoyo para pagar el teléfono, la luz (FPL), la renta y las medicinas que el seguro no cubre.',
+      body: [
+        'Muchos adultos mayores viven con un ingreso fijo, y una sola factura inesperada puede poner en riesgo su hogar, su comunicación con la familia y su salud. Nuestro programa de ayuda monetaria apoya el pago de facturas de teléfono, de luz (FPL), de la renta y de medicinas recetadas que el seguro no cubre.',
+        'Cada solicitud es revisada de forma individual por nuestro equipo. Use nuestro formulario de ayuda urgente para decirnos qué necesita y le daremos seguimiento.',
+      ],
+      impact: 'Se financia con donantes como usted: cada dólar ayuda a que un adulto mayor siga comunicado, con luz y con un techo sobre su cabeza.',
+    },
+  },
+  {
     id: 'hygiene',
     image: '/images/hygiene_donations.webp',
     en: {
@@ -110,8 +133,8 @@ export default function Programs() {
     path: '/programs',
     title: t('Programs & Services for Seniors | The Golden Years Foundation', 'Programas y servicios para adultos mayores | The Golden Years Foundation'),
     description: t(
-      'Food deliveries, hygiene kits, companionship and benefits navigation for low-income seniors in Miami-Dade, FL.',
-      'Entregas de alimentos, kits de higiene, compañía y orientación sobre beneficios para adultos mayores de bajos ingresos en Miami-Dade, FL.'
+      'Food deliveries, financial assistance, hygiene kits, companionship and benefits navigation for low-income seniors in Miami-Dade, FL.',
+      'Entregas de alimentos, ayuda monetaria, kits de higiene, compañía y orientación sobre beneficios para adultos mayores de bajos ingresos en Miami-Dade, FL.'
     ),
   });
 
@@ -120,7 +143,7 @@ export default function Programs() {
   return (
     <>
       <PageHero eyebrow={t('Programs & Services', 'Programas y servicios')} title={t('Practical help, delivered with love', 'Ayuda práctica, entregada con amor')}
-        subtitle={t('Four programs working together to keep Miami-Dade seniors fed, clean and connected.', 'Cuatro programas que trabajan juntos para que los adultos mayores de Miami-Dade estén alimentados, limpios y acompañados.')}
+        subtitle={t('Five programs working together to keep Miami-Dade seniors fed, supported, clean and connected.', 'Cinco programas que trabajan juntos para que los adultos mayores de Miami-Dade estén alimentados, apoyados, limpios y acompañados.')}
         image="/images/hygiene.webp" />
 
       <nav aria-label={t('Programs', 'Programas')} className="sticky top-[68px] z-30 bg-white/95 backdrop-blur border-b">
@@ -134,13 +157,20 @@ export default function Programs() {
       <div className="mx-auto max-w-6xl px-4 py-16 space-y-20">
         {list.map((p, i) => (
           <article key={p.id} id={p.id} className={`grid md:grid-cols-2 gap-10 items-center scroll-mt-32 ${i % 2 ? 'md:[&>*:first-child]:order-2' : ''}`}>
-            <img src={p.image} alt={p.title} width="800" height="600" loading="lazy" decoding="async" className="w-full h-80 object-cover rounded-3xl shadow-xl" />
+            {p.image ? (
+              <img src={p.image} alt={p.title} width="800" height="600" loading="lazy" decoding="async" className="w-full h-80 object-cover rounded-3xl shadow-xl" />
+            ) : (
+              <div role="img" aria-label={p.title} className="w-full h-80 rounded-3xl shadow-xl flex items-center justify-center text-7xl tracking-widest text-white" style={{ background: 'linear-gradient(135deg, #065f46 0%, #0d9488 55%, #f59e0b 130%)' }}>{p.emojis}</div>
+            )}
             <div>
               <h2 className="text-3xl font-extrabold text-slate-900 mb-3">{p.title}</h2>
               <p className="text-lg text-emerald-700 font-semibold mb-4">{p.summary}</p>
               {p.body.map((para, k) => <p key={k} className="text-slate-700 leading-relaxed mb-4">{para}</p>)}
               <div className="rounded-2xl bg-amber-50 border border-amber-200 px-5 py-4 text-amber-900 font-semibold mb-5">💡 {p.impact}</div>
               <div className="flex flex-wrap gap-3">
+                {p.id === 'financial' && (
+                  <Link to="/emergency-help" className="rounded-xl px-5 py-3 font-black text-white bg-rose-600 hover:bg-rose-500">{t('Request this help', 'Solicitar esta ayuda')}</Link>
+                )}
                 <Link to="/donate" className="rounded-xl px-5 py-3 font-black text-white bg-gradient-to-r from-emerald-600 to-teal-600 hover:brightness-110">{t('Support this program', 'Apoye este programa')}</Link>
                 <Link to="/volunteer" className="rounded-xl px-5 py-3 font-bold text-emerald-700 border border-emerald-200 hover:bg-emerald-50">{t('Volunteer', 'Sea voluntario')}</Link>
               </div>

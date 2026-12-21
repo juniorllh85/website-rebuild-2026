@@ -5,7 +5,7 @@ import { prerenderToNodeStream } from 'react-dom/static';
 import App from './App.jsx';
 import { ssrState, localize } from './router.jsx';
 
-const BASE_ROUTES = ['/', '/about', '/mission', '/programs', '/news', '/volunteer', '/contact', '/donate', '/request-help', '/emergency-help'];
+const BASE_ROUTES = ['/', '/about', '/mission', '/programs', '/news', '/volunteer', '/contact', '/donate', '/request-help', '/emergency-help', '/gracias'];
 
 // English + Spanish (/es/...) versions of every page.
 export const ROUTES = BASE_ROUTES.flatMap((r) => [

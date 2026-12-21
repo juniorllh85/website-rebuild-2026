@@ -18,6 +18,7 @@ const routes = {
   "/donate": lazy(() => import("./pages/Donate")),
   "/request-help": lazy(() => import("./pages/RequestHelp")),
   "/emergency-help": lazy(() => import("./pages/EmergencyHelp")),
+  "/gracias": lazy(() => import("./pages/Thanks")),
 };
 
 export default function App() {

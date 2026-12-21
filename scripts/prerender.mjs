@@ -38,6 +38,8 @@ for (const { path: urlPath, route, lang } of ROUTES) {
   } else {
     console.warn(`WARNING: ${urlPath} did not call useSeo()`);
   }
+  // The thank-you page must not appear in search results.
+  if (route === '/gracias') page = page.replace('content="index, follow"', 'content="noindex, follow"');
   // The hero image is only on the home page; don't preload it elsewhere.
   if (route !== '/') page = page.replace(/\s*<link rel="preload" as="image"[^>]*>/, '');
   const file = urlPath === '/' ? 'index.html' : `${urlPath.slice(1)}.html`;

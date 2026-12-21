@@ -3,7 +3,13 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const { type, data } = req.body;
+  const { type, data: rawData } = req.body || {};
+  const data = rawData && typeof rawData === 'object' ? Object.fromEntries(Object.entries(rawData).map(([k, v]) => [String(k).slice(0, 60), String(v ?? '').slice(0, 2000)])) : {};
+
+  // Anti-spam honeypot: real visitors never fill this hidden field.
+  if (data.website) {
+    return res.status(200).json({ success: true });
+  }
   const BREVO_API_KEY = process.env.BREVO_API_KEY;
 
   if (!BREVO_API_KEY) {
@@ -40,6 +46,9 @@ export default async function handler(req, res) {
       break;
     case 'ayuda_emergencia':
       subject = '🚨 EMERGENCY HELP REQUEST - TGYF' + (data && data.urgency ? ' (' + data.urgency + ')' : '');
+      break;
+    case 'comentario':
+      subject = 'New COMMENT awaiting approval - TGYF';
       break;
     case 'contacto':
       subject = 'New Contact Message - TGYF';
@@ -89,7 +98,7 @@ export default async function handler(req, res) {
     const isHelpRequest = type === 'ayuda_emergencia' || type === 'solicitud_ayuda';
     const isEs = String(data.site_language || '').startsWith('ES');
 
-    if (userEmail && userEmail.includes('@')) {
+    if (type !== 'comentario' && userEmail && userEmail.includes('@')) {
       const autoReplyHtml = isHelpRequest ? `
         <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #1e293b;">
           <div style="background: #059669; padding: 30px; text-align: center; border-radius: 12px 12px 0 0;">

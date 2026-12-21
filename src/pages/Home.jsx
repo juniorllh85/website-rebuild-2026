@@ -6,6 +6,7 @@ import HowWeHelp from '../components/HowWeHelp';
 import Testimonials from '../components/Testimonials';
 import Blog from '../components/Blog';
 import Videos from '../components/Videos';
+import Comments from '../components/Comments';
 import DonationSection from '../components/DonationSection';
 import { CtaBand } from '../components/PageParts';
 import { useSeo, useT } from '../router';
@@ -26,6 +27,7 @@ export default function Home({ onDonateClick, onFormModalOpen }) {
       <CtaBand />
       <Testimonials onDonateClick={onDonateClick} />
       <Videos />
+      <Comments />
       <Blog limit={3} />
       <DonationSection onDonateClick={onDonateClick} onFormModalOpen={onFormModalOpen} />
     </>

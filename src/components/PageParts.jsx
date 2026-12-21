@@ -98,17 +98,18 @@ export function InlineForm({ type, fields, submitLabel, id, successTitle, succes
         <label key={f.name} className={`grid gap-2 ${f.full ? 'sm:col-span-2' : ''}`}>
           <span className="text-sm font-semibold text-slate-800">{f.label}{f.required && ' *'}</span>
           {f.type === 'textarea' ? (
-            <textarea name={f.name} required={f.required} className={`${inputCls} min-h-[120px]`} />
+            <textarea name={f.name} required={f.required} maxLength={f.maxLength} className={`${inputCls} min-h-[120px]`} />
           ) : f.type === 'select' ? (
             <select name={f.name} required={f.required} className={inputCls} defaultValue="">
               <option value="" disabled>{t('Select…', 'Seleccione…')}</option>
               {f.options.map((o) => <option key={o} value={o}>{o}</option>)}
             </select>
           ) : (
-            <input name={f.name} type={f.type || 'text'} required={f.required} className={inputCls} />
+            <input name={f.name} type={f.type || 'text'} required={f.required} maxLength={f.maxLength} className={inputCls} />
           )}
         </label>
       ))}
+      <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 opacity-0" />
       <div className="sm:col-span-2">
         <button type="submit" disabled={status === 'sending'}
           className="w-full rounded-2xl py-4 font-black text-white bg-gradient-to-r from-emerald-600 to-teal-600 shadow-lg hover:brightness-110 transition disabled:opacity-60">

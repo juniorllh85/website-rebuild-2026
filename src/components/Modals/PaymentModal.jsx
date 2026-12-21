@@ -202,8 +202,13 @@ export default function PaymentModal({
                 <button
                   onClick={async () => {
                     if (!requireDonor()) return;
+                    // Open the tab right away (inside the click) so the browser does not block it as a popup,
+                    // then send the notification and point the tab to the checkout.
+                    const checkoutTab = window.open('', '_blank');
                     await handleNotifyDonation('card');
-                    window.open('https://square.link/u/QzwHjl0K', '_blank');
+                    const checkoutUrl = 'https://square.link/u/QzwHjl0K';
+                    if (checkoutTab) checkoutTab.location.href = checkoutUrl;
+                    else window.location.href = checkoutUrl;
                   }}
                   disabled={isSubmitting}
                   className="w-full flex items-center justify-center gap-3 bg-slate-900 text-white hover:bg-slate-800 rounded-2xl py-4 font-semibold shadow-sm transition group disabled:opacity-50"

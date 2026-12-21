@@ -170,7 +170,7 @@ export default function DonationSection({ onDonateClick, onFormModalOpen }) {
           <div className="flex-1">
             <div className="text-sm font-black text-white mb-1">{t('Secure Online Donations — 100% Safe', 'Donaciones en línea seguras, 100% protegidas')}</div>
             <p className="text-sm" style={{ color: 'rgba(148,163,184,0.8)' }}>
-              {t('We accept ', 'Aceptamos ')}<strong className="text-white">{t('credit & debit cards', 'tarjetas de crédito y débito')}</strong>{t(" securely via Stripe. Your payment information is encrypted and never stored on our servers. All donations are tax-deductible — you'll receive a receipt instantly.", ' de forma segura a través de Stripe. Su información de pago está cifrada y nunca se guarda en nuestros servidores. Todas las donaciones son deducibles de impuestos y recibirá un recibo al instante.')}
+              {t('We accept ', 'Aceptamos ')}<strong className="text-white">{t('credit & debit cards', 'tarjetas de crédito y débito')}</strong>{t(" securely via Square. Your payment information is encrypted and never stored on our servers. All donations are tax-deductible — you'll receive a receipt instantly.", ' de forma segura a través de Square. Su información de pago está cifrada y nunca se guarda en nuestros servidores. Todas las donaciones son deducibles de impuestos y recibirá un recibo al instante.')}
             </p>
           </div>
           <div className="flex flex-col gap-2 items-center flex-shrink-0">

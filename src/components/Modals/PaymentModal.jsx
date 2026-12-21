@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { donationAmounts, whatsappInfo } from '../../data/constants';
 import { useT, useLang } from '../../router';
+import { getCheckoutUrl } from '../../lib/donate';
 
 export default function PaymentModal({
   isOpen,
@@ -202,13 +203,10 @@ export default function PaymentModal({
                 <button
                   onClick={async () => {
                     if (!requireDonor()) return;
-                    // Open the tab right away (inside the click) so the browser does not block it as a popup,
-                    // then send the notification and point the tab to the checkout.
-                    const checkoutTab = window.open('', '_blank');
+                    // Same-tab navigation (not a popup) so browsers never block it; the donor
+                    // returns to our /gracias page after paying.
                     await handleNotifyDonation('card');
-                    const checkoutUrl = 'https://square.link/u/QzwHjl0K';
-                    if (checkoutTab) checkoutTab.location.href = checkoutUrl;
-                    else window.location.href = checkoutUrl;
+                    window.location.href = await getCheckoutUrl(amountShown);
                   }}
                   disabled={isSubmitting}
                   className="w-full flex items-center justify-center gap-3 bg-slate-900 text-white hover:bg-slate-800 rounded-2xl py-4 font-semibold shadow-sm transition group disabled:opacity-50"

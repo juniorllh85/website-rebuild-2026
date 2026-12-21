@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { PageHero } from '../components/PageParts';
 import { Link, useSeo, useT } from '../router';
 import { ORG } from '../data/site';
+import { getCheckoutUrl } from '../lib/donate';
 
 const amounts = [
   { v: 1, en: 'Every dollar counts', es: 'Cada dólar cuenta' },
@@ -15,6 +16,15 @@ const amounts = [
 
 export default function Donate() {
   const [amount, setAmount] = useState(25);
+  const [redirecting, setRedirecting] = useState(false);
+
+  // Creates a Square payment link on our server (so the donor returns to /gracias) and goes to it.
+  const goToCheckout = async (e) => {
+    e.preventDefault();
+    if (redirecting) return;
+    setRedirecting(true);
+    window.location.href = await getCheckoutUrl(amount);
+  };
   const t = useT();
   useSeo({
     path: '/donate',
@@ -42,14 +52,14 @@ export default function Donate() {
               </button>
             ))}
           </div>
-          <a id="donate-secure-checkout" href={ORG.donateUrl} target="_blank" rel="noopener noreferrer"
+          <a id="donate-secure-checkout" href={ORG.donateUrl} onClick={goToCheckout} aria-busy={redirecting}
             className="block text-center w-full rounded-2xl py-4 font-black text-lg text-white bg-gradient-to-r from-emerald-600 to-teal-600 shadow-lg hover:brightness-110 transition">
-            🔒 {t('Donate securely', 'Donar de forma segura')}
+            🔒 {redirecting ? t('Opening secure checkout…', 'Abriendo pago seguro…') : t(`Donate $${amount} securely`, `Donar $${amount} de forma segura`)}
           </a>
           <p className="mt-3 text-xs text-center text-slate-500">
             {t(
-              `You will be redirected to our secure Square checkout (HTTPS, PCI-compliant). Enter $${amount} or any amount you choose. We never see or store your card details.`,
-              `Será redirigido a nuestro pago seguro de Square (HTTPS, cumple con PCI). Ingrese $${amount} o la cantidad que usted elija. Nunca vemos ni guardamos los datos de su tarjeta.`
+              `You will be redirected to our secure Square checkout (HTTPS, PCI-compliant). You will donate $${amount} and then return to our website. We never see or store your card details.`,
+              `Será redirigido a nuestro pago seguro de Square (HTTPS, cumple con PCI). Donará $${amount} y luego volverá a nuestra página. Nunca vemos ni guardamos los datos de su tarjeta.`
             )}
           </p>
           <div className="mt-6 flex justify-center gap-4 text-xs text-slate-500">
